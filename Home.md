@@ -36,7 +36,7 @@ public class XXXplication extends Application{
     @Override
     public void onCreate(){
         super.onCreate();
-		//初始化SDK
+	//初始化SDK
         XiaoEWeb.init(this, "app_id", "sdk_id", XiaoEWeb.WebViewType.X5);
     }
 }
