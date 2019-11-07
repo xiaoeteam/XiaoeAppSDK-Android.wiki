@@ -1,21 +1,26 @@
 小鹅通店铺SDK Android接入说明
-#### 一、前置条件
-1、注册使用小鹅店铺，取得店铺appID
+### 一、前置条件
 
+1、注册使用小鹅店铺，取得店铺appID
 2、购买小鹅店铺sdk接入服务，取得sdkAppId
-#### 二、引入SDK
+
+### 二、引入SDK
+
 Android SDK暂时只提供aar的方式进行下载，eclipse开发等待后续升级
+
 1、SDK文件说明：
+
 SDK内包含aar文件、sdk使用demo、sdk接入文档、sdk更新说明
-#### 三、接入指引
-##### 1.引入方式
+
+### 三、接入指引
+#### 1.引入方式
 将”xiaoe_shop_sdk_release_vx.x.x.aar”文件拷贝进待接入sdk的moudle下的“libs”目录下，并加入gradle依赖。若“libs”文件夹不存在，需新建该文件夹
 
 ![](http://doc.xiaoeknow.com/server/../Public/Uploads/2019-11-01/5dbbe3a29c422.png)
 
 
 
-##### 2.权限声明
+#### 2.权限声明
 
 AndroidManifest.xml里加入权限声明如下：
 ```xml
