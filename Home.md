@@ -19,7 +19,7 @@
 
 在project的build.gradle文件中添加以下代码：
 
-`
+```java
 allprojects {
     repositories {
         maven {
@@ -27,7 +27,7 @@ allprojects {
         }
     }
 }
-`
+```
 
 在子项目build.gradle的dependencies中根据需求引入依赖:
 
