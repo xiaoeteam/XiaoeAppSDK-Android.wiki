@@ -9,7 +9,10 @@ SDK内包含aar文件、sdk使用demo、sdk接入文档、sdk更新说明
 #### 三、接入指引
 ###### 1.引入方式
 将”xiaoe_shop_sdk_release_vx.x.x.aar”文件拷贝进待接入sdk的moudle下的“libs”目录下，并加入gradle依赖。若“libs”文件夹不存在，需新建该文件夹
+
 ![](http://doc.xiaoeknow.com/server/../Public/Uploads/2019-11-01/5dbbe3a29c422.png)
+
+
 
 ###### 2.权限声明
 
