@@ -14,7 +14,7 @@ SDK内包含aar文件、sdk使用demo、sdk接入文档、sdk更新说明
 
 
 
-###### 2.权限声明
+##### 2.权限声明
 
 AndroidManifest.xml里加入权限声明如下：
 ```xml
@@ -29,7 +29,7 @@ AndroidManifest.xml里开启硬件加速和配置屏幕旋转，必须在加载�
     android:configChanges="orientation|screenSize|keyboardHidden"
     android:hardwareAccelerated="true"/>
 ```
-###### 3.初始化SDK
+##### 3.初始化SDK
 在自定义Application中对SDK进行初始化，如下：
 ```java
 public class XXXplication extends Application{
@@ -47,7 +47,7 @@ app_id：店铺Id
 sdk_id：申请嵌入SDK获取的Id
 type：WebView内核类型（原生：WebViewType.Android；腾讯X5内核：WebViewType.X5；建议使用腾讯X5内核）
 
-###### 4.加载Web页面
+##### 4.加载Web页面
 SDK采用动态添加WebView的方式去加载网页，无需在布局文件中添加WebView，只需要在调用时指定WebView的布局容器即可。具体调用方式如下：
 ```java
 XiaoEWeb.with(this)
@@ -79,7 +79,7 @@ XiaoEWeb.with(this)
   .loadUrl()
 ```
 
-###### 5.注册店铺页面回调
+##### 5.注册店铺页面回调
 sdk针对小鹅店铺提供如下的页面回调事件:
 
 ```java
@@ -97,7 +97,7 @@ public interface JsBridgeListener{
 ```
 在监听器内通过actionType区分不同的回调事件，具体实现方式参考demo实现。
 
-###### 6.登录授权同步
+##### 6.登录授权同步
 小鹅的店铺，必须需要token鉴权才能进入店铺商品详情页等业务操作或个人信息页面，（获取token的方式见API文档）获取到token后需调用下面方法进行同步：
 ```java
 public void sync(XEToken xeToken){}
@@ -114,20 +114,20 @@ public class XEToken{
 ```java
 public void syncNot(){}
 ```
-###### 7.WebView生命周期管理
+##### 7.WebView生命周期管理
 为了避免内存泄漏，需要在activity或fragment的对应生命周期函数内调用webview对应的生命周期函数：
 ```java
 XiaoEWeb.webLifeCycle().onResume();
 XiaoEWeb.webLifeCycle().onPause();
 XiaoEWebwebLifeCycle().onDestroy();
 ```
-###### 8.页面预加载
+##### 8.页面预加载
 为了提供对某些页面的加载速度，sdk提供了预加载实现方案（暂时只支持一级页面的预加载）
 ```java
 XiaoEWeb.preloadingUrl(context,url);
 ```
 
-###### 9.功能性方法
+##### 9.功能性方法
 ```java
 clearWebViewCache()：清除webview加载缓存
 loginCancel()：退出登录
