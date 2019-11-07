@@ -1,6 +1,7 @@
 小鹅通店铺SDK Android接入说明
 #### 一、前置条件
 1、注册使用小鹅店铺，取得店铺appID
+
 2、购买小鹅店铺sdk接入服务，取得sdkAppId
 #### 二、引入SDK
 Android SDK暂时只提供aar的方式进行下载，eclipse开发等待后续升级
