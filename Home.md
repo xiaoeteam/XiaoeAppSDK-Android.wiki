@@ -27,7 +27,7 @@ AndroidManifest.xml里开启硬件加速和配置屏幕旋转，必须在加载�
 ```xml
 <activity android:name=".XXXActivity"
     android:configChanges="orientation|screenSize|keyboardHidden"
-	android:hardwareAccelerated="true"/>
+    android:hardwareAccelerated="true"/>
 ```
 ###### 3.初始化SDK
 在自定义Application中对SDK进行初始化，如下：
