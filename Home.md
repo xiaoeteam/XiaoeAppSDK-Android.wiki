@@ -141,8 +141,9 @@ XiaoEWeb.preloadingUrl(context,url);
 ```
 
 #### 9.功能性方法
+
 ```java
 clearWebViewCache()：清除webview加载缓存
-loginCancel()：退出登录
-share()：获取分享内容（暂只支持分享店铺首页）
+loginCancel()：      退出登录
+share()：            获取分享内容（暂只支持分享店铺首页）
 ```
