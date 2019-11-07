@@ -11,7 +11,7 @@
 
 #### 1. aar的方式引入
 
-将”xiaoe_shop_sdk_release_vx.x.x.aar”文件拷贝进待接入sdk的moudle下的“libs”目录下，并加入gradle依赖。若“libs”文件夹不存在，需新建该文件夹
+下载Demo项目，将libs目录下的”xiaoe_shop_sdk_release_vx.x.x.aar”文件拷贝进待接入项目libs目录下，然后添加gradle依赖。
 
 ![](http://doc.xiaoeknow.com/server/../Public/Uploads/2019-11-01/5dbbe3a29c422.png)
 
