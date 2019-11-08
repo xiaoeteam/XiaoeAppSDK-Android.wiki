@@ -155,7 +155,7 @@ public void syncNot(){}
 ```java
 XiaoEWeb.webLifeCycle().onResume();
 XiaoEWeb.webLifeCycle().onPause();
-XiaoEWebwebLifeCycle().onDestroy();
+XiaoEWeb.webLifeCycle().onDestroy();
 ```
 
 #### 7.页面预加载
