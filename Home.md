@@ -9,3 +9,5 @@
 * [2.Android端接入指南](https://github.com/xiaoeteam/XiaoeAppSDK-Android/wiki/2.Android%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
 
 * [3. 常见问题](https://github.com/xiaoeteam/XiaoeAppSDK-Android/wiki/3.-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
+* [4. 版本更新](https://github.com/xiaoeteam/XiaoeAppSDK-Android/wiki/4.%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0)
